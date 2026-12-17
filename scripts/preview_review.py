@@ -31,7 +31,8 @@ def main():
         png = ROOT / "cache" / "rendered" / a.notebook_id / f"{int(g['page']):04d}.png"
         if not png.exists():
             sys.exit(f"missing rendered page {png}: pull_scribe_notebook first")
-        entries.append(dict(page=int(g["page"]), png_path=str(png), annotations=g.get("annotations", [])))
+        entries.append(dict(page=int(g["page"]), png_path=str(png),
+                            question=g.get("question", ""), annotations=g.get("annotations", [])))
     overlays = {int(k): ROOT / "cache" / "pdf_ink" / n for k, n in json.loads(a.ink_overlay or "{}").items()}
     pdf, count = build_review_pdf(a.notebook_id, "Preview", entries, a.summary, ink_overlays=overlays)
     out = ROOT / "cache" / "preview" / a.notebook_id
