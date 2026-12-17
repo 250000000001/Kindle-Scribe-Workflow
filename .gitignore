@@ -1,0 +1,14 @@
+.env
+.env.bak.*
+.venv/
+cache/
+_tmp/
+__pycache__/
+*.py[cod]
+downloads/
+preview_deps/
+katex_render/node_modules/
+tailscale-kit/auth.key
+tailscale-kit/tailscale_ip.txt
+tailscale-kit/bin/tailscale
+tailscale-kit/bin/tailscaled

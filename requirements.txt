@@ -1,0 +1,6 @@
+mcp>=2.3.0
+paramiko>=3.0.0
+python-dotenv>=1.0.0
+amazon.ion>=0.16.1
+Pillow>=10.0.0
+starlette>=0.40.0
